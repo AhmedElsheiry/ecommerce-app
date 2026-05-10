@@ -1,0 +1,7 @@
+node_modules
+.git
+*.log
+.env
+db_post/
+README.md
+nginx/
